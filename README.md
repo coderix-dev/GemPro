@@ -49,13 +49,27 @@
 
 ---
 
-## Cara Menggunakan
+## Tutorial Langkah-Langkah Penggunaan
 
-1. Unduh `GemPro.exe` dari halaman **[Releases](../../releases/latest)**.
-2. Jalankan `GemPro.exe` (klik **Yes** saat prompt UAC Administrator muncul agar docking jendela MuMu berjalan mulus).
-3. Tunggu hingga MuMu Player terhubung, **Root: Aktif**, dan email Google Play aktif terdeteksi otomatis.
-4. Klik tombol **Scan Penawaran** (yang berkedip setelah email terdeteksi).
-5. Pilih penawaran yang diinginkan lalu klik **Buka Checkout Terpilih** — tinjau harga, durasi trial, dan jadwal perpanjangan langsung di layar MuMu sebelum menekan **Subscribe** secara manual.
+### Persiapan Awal
+1. Unduh `GemPro.exe` dari link di atas atau halaman **[Releases](../../releases/latest)**.
+2. Jalankan `GemPro.exe` — klik **Yes** saat prompt UAC Administrator muncul agar MuMu Player bisa berjalan dan menempel otomatis di slot kanan.
+3. Tunggu hingga MuMu Player terhubung (status **ADB** & **Root: Aktif**). Pastikan kamu sudah login ke akun Google tujuan di **Google Play Store** / **Google One** pada layar MuMu.
+
+### Alur Pemindaian & Checkout
+1. **Deteksi Akun**  
+   Tunggu email Google Play terdeteksi otomatis di kolom **Akun Google Play Aktif** pada bilah atas (atau klik **Deteksi Akun** jika baru saja berganti akun di MuMu).
+2. **Scan Penawaran**  
+   Setelah akun terdeteksi, tombol **Scan Penawaran** akan berkedip. Klik **Scan Penawaran** dan tunggu hingga daftar penawaran Google AI Pro muncul di tabel.
+3. **Pilih Satu Produk**  
+   Centang **satu** produk/SKU yang ingin dicoba dari daftar hasil scan. Kamu bisa memanfaatkan filter (*Semua*, *Tanpa 15 Bulan*, *12 Bulan ke Atas*) atau tombol pilih cepat (*18 Bulan*, *12 Bulan*, *6 Bulan*).
+4. **Checkout**  
+   Klik **Buka Checkout Terpilih**. Halaman konfirmasi langganan Google Play akan terbuka langsung di layar MuMu Player. Periksa rincian harga hari ini (`Rp0` / `Free`), durasi trial, dan jadwal perpanjangan, lalu tekan **Subscribe** secara manual.
+5. **Jika Gagal, Pilih Produk Lain**  
+   Apabila checkout gagal, error, atau penawaran tidak memenuhi syarat (*not eligible*) pada produk yang dipilih:
+   - Lepas centang produk sebelumnya (atau klik **Batal Pilih**).
+   - **Pilih satu produk lain** dari daftar hasil scan (coba varian SKU atau durasi lain).
+   - Klik kembali **Buka Checkout Terpilih** dan ulangi sampai menemukan produk yang berhasil terbuka di Google Play.
 
 ---
 
