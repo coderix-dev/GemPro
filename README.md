@@ -12,7 +12,15 @@
 
 ## Unduh
 
-Unduh file rilis terbaru (`GemPro.exe`) langsung dari halaman **[Releases](../../releases/latest)**.
+<p align="center">
+  <a href="https://github.com/coderix-dev/GemPro/releases/download/v1.0.0/GemPro.exe">
+    <img src="https://img.shields.io/badge/Download-GemPro.exe%20(v1.0.0)-f97316?style=for-the-badge&logo=windows&logoColor=white" alt="Download GemPro.exe" />
+  </a>
+</p>
+
+- **Unduh Langsung (`GemPro.exe` v1.0.0 — ~10.92 MB)**: [https://github.com/coderix-dev/GemPro/releases/download/v1.0.0/GemPro.exe](https://github.com/coderix-dev/GemPro/releases/download/v1.0.0/GemPro.exe)
+- **Halaman Semua Rilis**: [https://github.com/coderix-dev/GemPro/releases/latest](https://github.com/coderix-dev/GemPro/releases/latest)
+- **SHA-256**: `CA79686C22BD3DE47D265888DC99577A2B0EACFE3C67C4E49E953F243B58D5B0`
 
 > **Catatan Windows SmartScreen:** Karena binary ini belum ditandatangani dengan sertifikat *code-signing* komersial, Windows mungkin menampilkan peringatan *"Windows protected your PC"* saat pertama kali dijalankan. Klik **More info → Run anyway** untuk melanjutkan.
 
